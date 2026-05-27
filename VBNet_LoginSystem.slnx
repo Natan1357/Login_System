@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VBNet_LoginSystem/VBNet_LoginSystem.vbproj" Id="7113313f-0d7c-4599-b620-166e738eb3a1" />
+  <Project Path="VBNet_LoginSystem_Installer/VBNet_LoginSystem_Installer.vdproj" Type="Installer" />
+</Solution>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+VBNet_LoginSystem
+</name>
+</assembly>
+<members>
+<member name="T:VBNet_LoginSystem.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:VBNet_LoginSystem.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:VBNet_LoginSystem.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:VBNet_LoginSystem.Form1.ValidateLogin(System.String,System.String)">
+ <summary>
+ Step 3: The Function that reads the CSV file using StreamReader 
+ and checks if the credentials match any row.
+ </summary>
+</member>
+<member name="M:VBNet_LoginSystem.Form1.btnLogin_Click(System.Object,System.EventArgs)">
+ <summary>
+ Action sequence triggered when the user clicks the login button.
+ </summary>
+</member>
+</members>
+</doc>
